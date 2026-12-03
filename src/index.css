@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Assistant:wght@200;300;400;500;600;700;800&family=Bellefair&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Rubik:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  /* Preserved Admin Dashboard tokens */
+  --font-sans: "Assistant", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --color-wedding-gold: #D4AF37;
+  --color-wedding-beige: #FDFBF7;
+  --color-wedding-soft: #F5F5F5;
+  --color-wedding-green: #8F9779;
+
+  /* Guest-facing RSVP editorial wedding tokens */
+  --font-display: "Bellefair", "Cormorant Garamond", Georgia, serif;
+  --font-body: "Rubik", "Assistant", ui-sans-serif, system-ui, sans-serif;
+  --color-ivory-canvas: #FAF7F2;
+  --color-ivory-surface: #FFFFFF;
+  --color-linen-soft: #F2ECE1;
+  --color-sand-border: #E4DBC9;
+  --color-ink-primary: #242621;
+  --color-ink-muted: #686259;
+  --color-sage-primary: #4A6353;
+  --color-sage-hover: #3B5043;
+  --color-sage-soft: #EDF2EE;
+  --color-bronze-accent: #9C7A49;
+  --color-rose-muted: #8B4A4A;
+  --color-rose-soft: #FAF0F0;
+}
+
+body {
+  background-color: var(--color-wedding-beige);
+  color: #333;
+  direction: rtl;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.8);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
