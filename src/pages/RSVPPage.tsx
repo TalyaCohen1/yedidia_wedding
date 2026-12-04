@@ -435,9 +435,6 @@ export default function RSVPPage() {
               <h2 className="font-display text-4xl text-ink-primary font-normal">
                 אישור הגעה
               </h2>
-              <p className="text-sm sm:text-base text-ink-muted mt-1">
-                מלאו את הפרטים ונשמח לדעת אם ניפגש ברחבה
-              </p>
             </div>
 
             <form onSubmit={handleSubmit} className="space-y-7" noValidate>
